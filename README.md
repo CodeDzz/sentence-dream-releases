@@ -8,4 +8,6 @@ Official Sentence Dream desktop releases
 
 - [Windows x64 installer (.exe)](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-Setup-0.2.6.exe)
 - [Linux x64 archive (.tar.gz)](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-0.2.6-linux-x64.tar.gz)
+- [macOS Apple Silicon (.dmg)](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-0.2.6-mac-arm64.dmg)
+- [macOS Intel (.dmg)](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-0.2.6-mac-x64.dmg)
 <!-- sentence-dream:downloads:end -->
