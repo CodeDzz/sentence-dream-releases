@@ -19,3 +19,9 @@ Official Sentence Dream desktop and mobile releases
 - [Mobile SHA-256 checksums](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-0.2.6-mobile-SHA256SUMS.txt)
 
 The iOS archive cannot be installed directly from Safari.
+
+## See Sentence Dream in action
+
+[Watch the one-minute tour](https://ai.sentencedream.com/downloads#preview) · [Download the English video (MP4, 105 MB)](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-English.mp4) · [Download the iPad overview (PNG)](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-English-iPad-Overview.png)
+
+![Eight iPad screens showing sentence analysis, translations, vocabulary practice and Word Drive](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.6/Sentence-Dream-English-iPad-Overview.png)
