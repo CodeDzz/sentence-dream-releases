@@ -31,14 +31,11 @@ This repository hosts the official desktop and mobile releases of Sentence Dream
 
 ## Mobile downloads
 
-- [iOS 1.0 (build 6) IPA archive](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.7/SentenceDream-iOS-1.0-6.ipa)
-- [iOS SHA-256 checksums](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.7/Sentence-Dream-0.2.7-ios-SHA256SUMS.txt)
+- **iOS & iPadOS** — Coming soon to the App Store
 - [Android APK](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.7/SentenceDream-Android.apk)
 - [Android SHA-256 checksums](https://github.com/CodeDzz/sentence-dream-releases/releases/download/v0.2.7/Sentence-Dream-0.2.7-android-SHA256SUMS.txt)
 
 If you installed the Android APK from v0.2.6, back up any local data before uninstalling it. The new APK uses a different signing key and requires a fresh installation.
-
-The iOS archive cannot be installed directly from Safari.
 
 ## See Sentence Dream in action
 
