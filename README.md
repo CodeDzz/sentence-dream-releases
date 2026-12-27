@@ -1,7 +1,24 @@
-# sentence-dream-releases
-Official Sentence Dream desktop and mobile releases
+# Sentence Dream
 
-**[Download Sentence Dream for your platform](https://ai.sentencedream.com/downloads)**
+Sentence Dream is a **visual sentence parser** for English, Chinese, Japanese and Spanish. Enter a sentence to see how the words fit together, hear it read aloud and practice vocabulary in context.
+
+**[Download Sentence Dream for your platform](https://ai.sentencedream.com/downloads)** · [Try the interactive demo](https://ai.sentencedream.com/showcase) · [Open the web app](https://ai.sentencedream.com/)
+
+## How sentence parsing works
+
+> The young student learned a new sentence.
+
+The demo shows this sentence in six views. Phrase boxes group the words that belong together. A dependency diagram shows how **young** describes **student** and **new** describes **sentence**.
+
+| Subject | Verb | Direct object |
+| --- | --- | --- |
+| The young student | learned | a new sentence |
+
+- **Grammar and syntax** — Explore syntax trees, parts of speech and the links between words. Look up unfamiliar labels in the [grammar reference](https://ai.sentencedream.com/grammar).
+- **Translation and pronunciation** — Compare word-by-word translations, check meanings and follow each word as the sentence plays.
+- **Vocabulary practice** — Save words and phrases, review flashcards or try to recall each meaning before Word Drive reveals it.
+
+This repository hosts the official desktop and mobile releases of Sentence Dream.
 
 <!-- sentence-dream:downloads:start -->
 ## Direct downloads for [v0.2.7](https://github.com/CodeDzz/sentence-dream-releases/releases/tag/v0.2.7)
