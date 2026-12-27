@@ -2,7 +2,7 @@
 
 Sentence Dream is a **visual sentence parser** for English, Chinese, Japanese and Spanish. Enter a sentence to see how the words fit together, hear it read aloud and practice vocabulary in context.
 
-**[Download Sentence Dream for your platform](https://ai.sentencedream.com/downloads)** · [Try the interactive demo](https://ai.sentencedream.com/showcase) · [Open the web app](https://ai.sentencedream.com/)
+**[Download Sentence Dream for your platform](https://ai.sentencedream.com/downloads)** · [How it works](https://ai.sentencedream.com/how-it-works) · [Try the interactive demo](https://ai.sentencedream.com/showcase) · [Open the web app](https://ai.sentencedream.com/)
 
 ## How sentence parsing works
 
